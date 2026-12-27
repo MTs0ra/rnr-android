@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Build 45: nothing here any more. The Notebook is a window inside MainActivity; the debug hook is MainActivity's "text" and "autostart"
+     extras (am start with es text and ez autostart), active in debug builds only. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" />

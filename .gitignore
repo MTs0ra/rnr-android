@@ -1,0 +1,32 @@
+# build output
+.gradle/
+.kotlin/
+build/
+app/build/
+kokoro_pack/build/
+
+# machine-specific
+local.properties
+.idea/
+*.iml
+
+# model files (get them as described in README.md)
+*.onnx
+voices.bin
+*.tar.bz2
+
+# signing keys
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+keystore.properties
+
+# packages
+*.aab
+*.apk
+*.apks
+
+# local scratch
+_downloads/
